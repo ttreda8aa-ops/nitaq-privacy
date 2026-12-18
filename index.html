@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>نطاق — سياسة الخصوصية والأذونات | Nitaq Privacy &amp; Permissions</title>
-<meta name="description" content="سياسة الخصوصية والأذونات لتطبيق نطاق: ما يُحفظ على جهازك، ما يُرسل عبر الإنترنت، وما تطلبه الأذونات ولماذا. متاحة بالعربية والإنجليزية.">
+<title>سياسة الخصوصية والأذونات | Privacy Policy &amp; Permissions — نطاق Nitaq</title>
+<meta name="description" content="نطاق تطبيق إدارة أعمال ومحاسبة يعمل دون اتصال. صممناه بحيث تبقى بياناتك التجارية على جهازك، وهذه الصفحة تشرح بالتفصيل ما يُحفظ محلياً، وما قد يُرسل عبر الإنترنت، وما تطلبه الأذونات من جهازك ولماذا.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F7F5EF">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
-<meta property="og:title" content="نطاق — سياسة الخصوصية والأذونات">
-<meta property="og:description" content="بياناتك تبقى على جهازك. تعرّف على ما يجمعه تطبيق نطاق وما لا يجمعه، ولماذا يطلب كل إذن.">
+<meta property="og:title" content="سياسة الخصوصية والأذونات">
+<meta property="og:description" content="نطاق تطبيق إدارة أعمال ومحاسبة يعمل دون اتصال. صممناه بحيث تبقى بياناتك التجارية على جهازك، وهذه الصفحة تشرح بالتفصيل ما يُحفظ محلياً، وما قد يُرسل عبر الإنترنت، وما تطلبه الأذونات من جهازك ولماذا.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1424'/%3E%3Cpath d='M20 46V26a6 6 0 0 1 6-6h18v26H26a6 6 0 0 1-6-6z' fill='none' stroke='%234C8DFF' stroke-width='4'/%3E%3Cpath d='M28 34h12M28 40h8' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,11 +102,9 @@
   .group-head p { margin: 1px 0 0; font-size: 10.5px; color: var(--muted); font-weight: 600; }
   .cards { display: grid; gap: 10px; margin-top: 12px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 16px 15px; box-shadow: var(--shadow); scroll-margin-top: 84px; }
-  .card-head { display: flex; align-items: flex-start; gap: 12px; }
-  .card-icon { display: grid; place-items: center; width: 34px; height: 34px; flex: none; border-radius: 10px; background: var(--surface-2); color: var(--muted); }
-  .card-icon svg { width: 17px; height: 17px; }
+  .card-head { display: flex; align-items: baseline; gap: 10px; }
+  .card-num { font-variant-numeric: tabular-nums; font-size: 10px; font-weight: 800; color: var(--muted); flex: none; }
   .card h3 { margin: 0; font-size: 13.5px; font-weight: 800; line-height: 1.5; }
-  .card h3 .num { color: var(--muted); font-size: 10px; font-weight: 700; margin-inline-end: 6px; }
   .card p { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.95; }
   .card ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
   .card li { position: relative; padding-inline-start: 16px; font-size: 12px; color: var(--muted); line-height: 1.8; }
@@ -130,7 +128,7 @@
 
 <header class="topbar">
   <div class="shell topbar-inner">
-    <a class="brand" href="#top" aria-label="نطاق — البداية">
+    <a class="brand" href="#ar-top" aria-label="نطاق — البداية">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 64 64" fill="none"><path d="M20 46V26a6 6 0 0 1 6-6h18v26H26a6 6 0 0 1-6-6z" stroke="#4C8DFF" stroke-width="4"/><path d="M28 34h12M28 40h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
       </span>
@@ -145,253 +143,253 @@
 
 <main id="main" class="shell">
   <div class="lang-ar">
-    <section class="hero" id="top">
-      <p class="eyebrow">سياسة الخصوصية والأذونات</p>
-      <h1>الخصوصية أولاً. <span class="accent">بياناتك تبقى على جهازك.</span></h1>
-      <p class="lede">نطاق تطبيق إدارة أعمال ومحاسبة يعمل دون اتصال. صممناه بحيث تبقى بياناتك التجارية على جهازك، وهذه الصفحة تشرح بالتفصيل ما يُحفظ محلياً، وما قد يُرسل عبر الإنترنت، وما تطلبه الأذونات من جهازك ولماذا.</p>
-      <div class="meta"><span>آخر تحديث: 18 كانون الأول 2026</span><span>الإصدار 1.0</span><span>عربي + English</span></div>
-      <div class="summary">
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg><p>على جهازك: الفواتير والعملاء والمخزون والقيود</p></div>
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg><p>عبر الإنترنت: روابط الدعم وسجلات أخطاء تقنية</p></div>
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg><p>لا نبيع بياناتك ولا نشاركها لأغراض تسويقية</p></div>
-      </div>
-    </section>
-
-    <nav class="toc" aria-label="فهرس الأقسام">
-      <a href="#p-device">بياناتك على جهازك</a>
-      <a href="#p-online">ما يُرسل عبر الإنترنت</a>
-      <a href="#p-errors">سجلات الأخطاء</a>
-      <a href="#p-retention">مدة الاحتفاظ</a>
-      <a href="#p-sale">لا نبيع بياناتك</a>
-      <a href="#p-children">الأطفال</a>
-      <a href="#p-rights">حقوقك</a>
-      <a href="#p-changes">التغييرات</a>
-      <a href="#p-contact">التواصل</a>
-      <a href="#perm-camera">الأذونات</a>
-    </nav>
-
-    <section class="group" aria-labelledby="privacy-title">
-      <div class="group-head">
-        <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <div><h2 id="privacy-title">سياسة الخصوصية</h2><p>ما نجمعه، وما لا نجمعه، وكيف تبقى بياناتك ملكك</p></div>
-      </div>
-      <div class="cards">
-        <article class="card" id="p-device">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h4"/></svg></span><h3><span class="num">01</span>بياناتك تبقى على جهازك</h3></div>
-          <p>كل بياناتك التجارية — الفواتير، العملاء، الموردون، المخزون، القيود، الأرصدة والإعدادات — تُحفظ محلياً داخل التطبيق على جهازك. لا نملك وصولاً إليها ولا تُرسل إلى خوادمنا. أنت المالك والمسؤول عن النسخ الاحتياطية، وعند حذف التطبيق أو مسح بياناته تُحذف البيانات المحلية نهائياً ولا يمكن استعادتها إلا من نسخة احتياطية موجودة عندك.</p>
-        </article>
-        <article class="card" id="p-online">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><h3><span class="num">02</span>ما يُرسل عبر الإنترنت</h3></div>
-          <p>التطبيق يعمل كاملاً دون إنترنت. عند توفر الاتصال قد يرسل سجلات أخطاء تقنية لإصلاح المشكلة، ويجلب روابط الدعم والتواصل والتحديثات من خدمة الاستضافة. هذه الطلبات لا تحمل فواتيرك أو عملاءك أو مخزونك. لا توجد أدوات تتبّع أو تحليلات سلوكية.</p>
-        </article>
-        <article class="card" id="p-errors">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.1"/></svg></span><h3><span class="num">03</span>سجلات الأخطاء</h3></div>
-          <p>عند حدوث خطأ برمجي يرسل التطبيق تلقائياً سجلاً تقنياً محدوداً: نص الخطأ، الشاشة التي حدث فيها، وإصدار التطبيق. لا يتضمن السجل بياناتك التجارية أو كلمات المرور، ويُرسل بحد أقصى 20 تقريراً في اليوم. الغرض الوحيد إصلاح الخلل، والخاصية غير مرئية ولا تؤثر على عملك.</p>
-        </article>
-        <article class="card" id="p-retention">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><h3><span class="num">04</span>مدة الاحتفاظ</h3></div>
-          <p>سجلات الأخطاء تُحفظ على خدمة الاستضافة لمدة معقولة لأغراض التشخيص ثم تُزال دورياً. أما بياناتك التجارية فتبقى على جهازك فقط، ولا نملك نسخة منها.</p>
-        </article>
-        <article class="card" id="p-sale">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></span><h3><span class="num">05</span>لا نبيع بياناتك</h3></div>
-          <p>لا نبيع بياناتك ولا نشاركها مع أطراف ثالثة لأغراض تجارية أو تسويقية. لا نجمع بيانات شخصية عنك سوى ما تدخله بنفسك في التطبيق (مثل اسم المنشأة أو العملاء)، وهو يبقى على جهازك.</p>
-        </article>
-        <article class="card" id="p-children">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2"/><path d="M4 20c0-3 2.2-5 5-5s5 2 5 5M15 20c0-2 1-3.5 3-3.5"/></svg></span><h3><span class="num">06</span>الأطفال</h3></div>
-          <p>التطبيق مخصص لإدارة الأعمال والمحاسبة وليس موجهاً للأطفال، ولا نجمع بيانات عنهم.</p>
-        </article>
-        <article class="card" id="p-rights">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><h3><span class="num">07</span>حقوقك</h3></div>
-          <p>بياناتك عندك: يمكنك تصديرها (JSON أو PDF)، تعديلها، أو حذفها من داخل التطبيق أو بمسح بياناته. لأي طلب يتعلق بسجلات الأخطاء تواصل معنا عبر روابط الدعم داخل التطبيق.</p>
-        </article>
-        <article class="card" id="p-changes">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><h3><span class="num">08</span>التغييرات على هذه السياسة</h3></div>
-          <p>قد تُحدّث هذه السياسة عند تغيّر ميزات التطبيق. تاريخ آخر تحديث معروض أعلى الصفحة، والنسخة المحدثة تكون متاحة داخل التطبيق مع الإصدار الجديد.</p>
-        </article>
-        <article class="card" id="p-contact">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><h3><span class="num">09</span>التواصل</h3></div>
-          <p>لأي سؤال أو طلب يتعلق بالخصوصية، تواصل معنا عبر روابط الدعم والتواصل الظاهرة داخل التطبيق.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="group" aria-labelledby="permissions-title">
-      <div class="group-head">
-        <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-        <div><h2 id="permissions-title">الأذونات</h2><p>ما يطلبه أندرويد، ولماذا، وكيف تتحكم به</p></div>
-      </div>
-      <div class="cards">
-        <article class="card" id="perm-camera">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h3><span class="num">01</span>الكاميرا</h3></div>
-          <code class="perm">CAMERA</code>
-          <p>تُستخدم لمسح باركود المنتجات في الكاشير والجرد والمخزون، ولإضافة صور المنتجات إذا اخترت ذلك. تُطلب عند فتح الماسح لأول مرة، ويمكنك رفضها ويبقى الإدخال اليدوي للباركود متاحاً. لا تصوّر إلا ما توجّهه إليها، ولا تُرسل الصور إلى أي خادم.</p>
-        </article>
-        <article class="card" id="perm-internet">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg></span><h3><span class="num">02</span>الإنترنت</h3></div>
-          <code class="perm">INTERNET</code>
-          <p>مطلوب للخدمات الاختيارية فقط: روابط الدعم وسجلات الأخطاء. البيع والمخزون والمحاسبة كلها تعمل دون إنترنت، والتطبيق مصمم ليكون أوفلاين أولاً.</p>
-        </article>
-        <article class="card" id="perm-bluetooth">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 7 10 10-5 4V3l5 4L7 17"/></svg></span><h3><span class="num">03</span>البلوتوث</h3></div>
-          <code class="perm">BLUETOOTH · BLUETOOTH_SCAN · BLUETOOTH_CONNECT</code>
-          <p>للاتصال بالطابعة الحرارية وقارئ الباركود البلوتوث. من أندرويد 12 يُطلب إذن «الأجهزة القريبة» (البحث والاتصال)، وقبله إذن البلوتوث التقليدي. لا يُستخدم للإحاطة بموقعك، ولا يتصل إلا بالأجهزة التي تختارها من داخل التطبيق.</p>
-        </article>
-        <article class="card" id="perm-location">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3><span class="num">04</span>الموقع (شرط تقني قديم)</h3></div>
-          <code class="perm">ACCESS_FINE_LOCATION · ACCESS_COARSE_LOCATION</code>
-          <p>قد تطلبها إصدارات أندرويد 11 وأقدم كشرط نظام لمسح أجهزة البلوتوث القريبة، وليس لأن التطبيق يستخدم موقعك. التطبيق لا يقرأ موقعك ولا يخزنه ولا يرسله. على أندرويد 12 وأحدث لا تُطلب هذه الأذونات.</p>
-        </article>
-        <article class="card" id="perm-files">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg></span><h3><span class="num">05</span>الملفات والتخزين</h3></div>
-          <p>لا يطلب التطبيق صلاحية تخزين واسعة. عند تصدير PDF أو نسخة احتياطية تفتح نافذة الحفظ أو المشاركة الخاصة بأندرويد، وأنت تختار المكان. ملفات الاستعادة لا تُقرأ إلا عند اختيارك لها بنفسك.</p>
-        </article>
-        <article class="card" id="perm-control">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></span><h3><span class="num">06</span>كيف تتحكم بالأذونات</h3></div>
-          <p>يمكنك سحب أي إذن من: إعدادات أندرويد ← التطبيقات ← نطاق ← الأذونات. سحب إذن يعطّل الميزة المرتبطة به فقط: الكاميرا للمسح، والبلوتوث للطباعة، ويبقى بقية التطبيق يعمل.</p>
-          <ul>
-            <li>لحذف كل البيانات المحلية: إعدادات النظام ← نطاق ← مسح البيانات، أو من داخل التطبيق في الإعدادات ← البيانات ← إعادة تهيئة (تتطلب كتابة DELETE).</li>
-            <li>يمكنك إعادة منح الإذن في أي وقت من نفس الشاشة.</li>
-          </ul>
-        </article>
-        <article class="card" id="perm-none">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l18 18"/><path d="M10.6 5.1A9 9 0 0 1 21 12a9 9 0 0 1-2.5 5.2M6.3 6.3A9 9 0 0 0 12 21"/></svg></span><h3><span class="num">07</span>ما لا نجمعه</h3></div>
-          <p>التطبيق لا يطلب ولا يجمع:</p>
-          <ul>
-            <li>جهات الاتصال أو الرسائل أو سجل المكالمات.</li>
-            <li>الموقع الجغرافي.</li>
-            <li>الصور والملفات الشخصية.</li>
-            <li>بيانات بطاقات الدفع أو الحسابات البنكية.</li>
-            <li>الفواتير والعملاء والمخزون والقيود — تبقى على جهازك ولا تُرسل.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+  <section class="hero" id="ar-top">
+    <p class="eyebrow">سياسة الخصوصية والأذونات</p>
+    <h1>الخصوصية أولاً. <span class="accent">بياناتك تبقى على جهازك.</span></h1>
+    <p class="lede">نطاق تطبيق إدارة أعمال ومحاسبة يعمل دون اتصال. صممناه بحيث تبقى بياناتك التجارية على جهازك، وهذه الصفحة تشرح بالتفصيل ما يُحفظ محلياً، وما قد يُرسل عبر الإنترنت، وما تطلبه الأذونات من جهازك ولماذا.</p>
+    <div class="meta"><span>آخر تحديث: 18 كانون الأول 2026</span><span>الإصدار 1</span><span>عربي + English</span></div>
+    <div class="summary"><div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg><p>على جهازك: الفواتير والعملاء والمخزون والقيود</p></div>
+<div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg><p>عبر الإنترنت: روابط الدعم وسجلات أخطاء تقنية</p></div>
+<div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg><p>لا نبيع بياناتك ولا نشاركها لأغراض تسويقية</p></div></div>
+  </section>
+  <nav class="toc" aria-label="فهرس الأقسام"><a href="#p-device">بياناتك تبقى على جهازك</a><a href="#p-online">ما يُرسل عبر الإنترنت</a><a href="#p-errors">سجلات الأخطاء</a><a href="#p-retention">مدة الاحتفاظ</a><a href="#p-sale">لا نبيع بياناتك</a><a href="#p-children">الأطفال</a><a href="#p-rights">حقوقك</a><a href="#p-changes">التغييرات على هذه السياسة</a><a href="#p-contact">التواصل</a><a href="#perm-camera">الكاميرا</a><a href="#perm-internet">الإنترنت</a><a href="#perm-bluetooth">البلوتوث</a><a href="#perm-location">الموقع (شرط تقني قديم)</a><a href="#perm-files">الملفات والتخزين</a><a href="#perm-control">كيف تتحكم بالأذونات</a><a href="#perm-none">ما لا نجمعه</a></nav>
+  <section class="group">
+  <div class="group-head">
+    <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+    <div><h2>سياسة الخصوصية</h2><p>ما نجمعه، وما لا نجمعه، وكيف تبقى بياناتك ملكك</p></div>
   </div>
-
+  <div class="cards">
+    <article class="card" id="p-device">
+  <div class="card-head"><span class="card-num">01</span><h3>بياناتك تبقى على جهازك</h3></div>
+  
+  <p>كل بياناتك التجارية — الفواتير، العملاء، الموردون، المخزون، القيود، الأرصدة والإعدادات — تُحفظ محلياً داخل التطبيق على جهازك. لا نملك وصولاً إليها ولا تُرسل إلى خوادمنا. أنت المالك والمسؤول عن النسخ الاحتياطية، وعند حذف التطبيق أو مسح بياناته تُحذف البيانات المحلية نهائياً ولا يمكن استعادتها إلا من نسخة احتياطية موجودة عندك.</p>
+  
+</article>
+<article class="card" id="p-online">
+  <div class="card-head"><span class="card-num">02</span><h3>ما يُرسل عبر الإنترنت</h3></div>
+  
+  <p>التطبيق يعمل كاملاً دون إنترنت. عند توفر الاتصال قد يرسل سجلات أخطاء تقنية لإصلاح المشكلة، ويجلب روابط الدعم والتواصل والتحديثات من خدمة الاستضافة. هذه الطلبات لا تحمل فواتيرك أو عملاءك أو مخزونك. لا توجد أدوات تتبّع أو تحليلات سلوكية.</p>
+  
+</article>
+<article class="card" id="p-errors">
+  <div class="card-head"><span class="card-num">03</span><h3>سجلات الأخطاء</h3></div>
+  
+  <p>عند حدوث خطأ برمجي يرسل التطبيق تلقائياً سجلاً تقنياً محدوداً: نص الخطأ، الشاشة التي حدث فيها، وإصدار التطبيق. لا يتضمن السجل بياناتك التجارية أو كلمات المرور، ويُرسل بحد أقصى 20 تقريراً في اليوم. الغرض الوحيد إصلاح الخلل، والخاصية غير مرئية ولا تؤثر على عملك.</p>
+  
+</article>
+<article class="card" id="p-retention">
+  <div class="card-head"><span class="card-num">04</span><h3>مدة الاحتفاظ</h3></div>
+  
+  <p>سجلات الأخطاء تُحفظ على خدمة الاستضافة لمدة معقولة لأغراض التشخيص ثم تُزال دورياً. أما بياناتك التجارية فتبقى على جهازك فقط، ولا نملك نسخة منها.</p>
+  
+</article>
+<article class="card" id="p-sale">
+  <div class="card-head"><span class="card-num">05</span><h3>لا نبيع بياناتك</h3></div>
+  
+  <p>لا نبيع بياناتك ولا نشاركها مع أطراف ثالثة لأغراض تجارية أو تسويقية. لا نجمع بيانات شخصية عنك سوى ما تدخله بنفسك في التطبيق (مثل اسم المنشأة أو العملاء)، وهو يبقى على جهازك.</p>
+  
+</article>
+<article class="card" id="p-children">
+  <div class="card-head"><span class="card-num">06</span><h3>الأطفال</h3></div>
+  
+  <p>التطبيق مخصص لإدارة الأعمال والمحاسبة وليس موجهاً للأطفال، ولا نجمع بيانات عنهم.</p>
+  
+</article>
+<article class="card" id="p-rights">
+  <div class="card-head"><span class="card-num">07</span><h3>حقوقك</h3></div>
+  
+  <p>بياناتك عندك: يمكنك تصديرها (JSON أو PDF)، تعديلها، أو حذفها من داخل التطبيق أو بمسح بياناته. لأي طلب يتعلق بسجلات الأخطاء تواصل معنا عبر روابط الدعم داخل التطبيق.</p>
+  
+</article>
+<article class="card" id="p-changes">
+  <div class="card-head"><span class="card-num">08</span><h3>التغييرات على هذه السياسة</h3></div>
+  
+  <p>قد تُحدّث هذه السياسة عند تغيّر ميزات التطبيق. تاريخ آخر تحديث معروض أعلى الصفحة، والنسخة المحدثة تكون متاحة داخل التطبيق مع الإصدار الجديد.</p>
+  
+</article>
+<article class="card" id="p-contact">
+  <div class="card-head"><span class="card-num">09</span><h3>التواصل</h3></div>
+  
+  <p>لأي سؤال أو طلب يتعلق بالخصوصية، تواصل معنا عبر روابط الدعم والتواصل الظاهرة داخل التطبيق.</p>
+  
+</article>
+  </div>
+</section>
+<section class="group">
+  <div class="group-head">
+    <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+    <div><h2>الأذونات</h2><p>ما يطلبه أندرويد، ولماذا، وكيف تتحكم به</p></div>
+  </div>
+  <div class="cards">
+    <article class="card" id="perm-camera">
+  <div class="card-head"><span class="card-num">01</span><h3>الكاميرا</h3></div>
+  <code class="perm">CAMERA</code>
+  <p>تُستخدم لمسح باركود المنتجات في الكاشير والجرد والمخزون، ولإضافة صور المنتجات إذا اخترت ذلك. تُطلب عند فتح الماسح لأول مرة، ويمكنك رفضها ويبقى الإدخال اليدوي للباركود متاحاً. لا تصوّر إلا ما توجّهه إليها، ولا تُرسل الصور إلى أي خادم.</p>
+  
+</article>
+<article class="card" id="perm-internet">
+  <div class="card-head"><span class="card-num">02</span><h3>الإنترنت</h3></div>
+  <code class="perm">INTERNET</code>
+  <p>مطلوب للخدمات الاختيارية فقط: روابط الدعم وسجلات الأخطاء. البيع والمخزون والمحاسبة كلها تعمل دون إنترنت، والتطبيق مصمم ليكون أوفلاين أولاً.</p>
+  
+</article>
+<article class="card" id="perm-bluetooth">
+  <div class="card-head"><span class="card-num">03</span><h3>البلوتوث</h3></div>
+  <code class="perm">BLUETOOTH · BLUETOOTH_SCAN · BLUETOOTH_CONNECT</code>
+  <p>للاتصال بالطابعة الحرارية وقارئ الباركود البلوتوث. من أندرويد 12 يُطلب إذن «الأجهزة القريبة» (البحث والاتصال)، وقبله إذن البلوتوث التقليدي. لا يُستخدم للإحاطة بموقعك، ولا يتصل إلا بالأجهزة التي تختارها من داخل التطبيق.</p>
+  
+</article>
+<article class="card" id="perm-location">
+  <div class="card-head"><span class="card-num">04</span><h3>الموقع (شرط تقني قديم)</h3></div>
+  <code class="perm">ACCESS_FINE_LOCATION · ACCESS_COARSE_LOCATION</code>
+  <p>قد تطلبها إصدارات أندرويد 11 وأقدم كشرط نظام لمسح أجهزة البلوتوث القريبة، وليس لأن التطبيق يستخدم موقعك. التطبيق لا يقرأ موقعك ولا يخزنه ولا يرسله. على أندرويد 12 وأحدث لا تُطلب هذه الأذونات.</p>
+  
+</article>
+<article class="card" id="perm-files">
+  <div class="card-head"><span class="card-num">05</span><h3>الملفات والتخزين</h3></div>
+  
+  <p>لا يطلب التطبيق صلاحية تخزين واسعة. عند تصدير PDF أو نسخة احتياطية تفتح نافذة الحفظ أو المشاركة الخاصة بأندرويد، وأنت تختار المكان. ملفات الاستعادة لا تُقرأ إلا عند اختيارك لها بنفسك.</p>
+  
+</article>
+<article class="card" id="perm-control">
+  <div class="card-head"><span class="card-num">06</span><h3>كيف تتحكم بالأذونات</h3></div>
+  
+  <p>يمكنك سحب أي إذن من: إعدادات أندرويد ← التطبيقات ← نطاق ← الأذونات. سحب إذن يعطّل الميزة المرتبطة به فقط: الكاميرا للمسح، والبلوتوث للطباعة، ويبقى بقية التطبيق يعمل.</p>
+  <ul><li>لحذف كل البيانات المحلية: إعدادات النظام ← نطاق ← مسح البيانات، أو من داخل التطبيق في الإعدادات ← البيانات ← إعادة تهيئة (تتطلب كتابة DELETE).</li><li>يمكنك إعادة منح الإذن في أي وقت من نفس الشاشة.</li></ul>
+</article>
+<article class="card" id="perm-none">
+  <div class="card-head"><span class="card-num">07</span><h3>ما لا نجمعه</h3></div>
+  
+  <p>التطبيق لا يطلب ولا يجمع:</p>
+  <ul><li>جهات الاتصال أو الرسائل أو سجل المكالمات.</li><li>الموقع الجغرافي.</li><li>الصور والملفات الشخصية.</li><li>بيانات بطاقات الدفع أو الحسابات البنكية.</li><li>الفواتير والعملاء والمخزون والقيود — تبقى على جهازك ولا تُرسل.</li></ul>
+</article>
+  </div>
+</section>
+</div>
   <div class="lang-en">
-    <section class="hero">
-      <p class="eyebrow">Privacy Policy &amp; Permissions</p>
-      <h1>Privacy first. <span class="accent">Your data stays on your device.</span></h1>
-      <p class="lede">Nitaq is an offline-first business management and accounting app. It is designed so your business data stays on your device. This page explains in detail what is stored locally, what may be sent over the internet, and which device permissions the app requests and why.</p>
-      <div class="meta"><span>Last updated: December 18, 2026</span><span>Version 1.0</span><span>Arabic + English</span></div>
-      <div class="summary">
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg><p>On your device: invoices, customers, inventory, entries</p></div>
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg><p>Online: support links and technical error logs</p></div>
-        <div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg><p>We never sell your data or share it for marketing</p></div>
-      </div>
-    </section>
-
-    <nav class="toc" aria-label="Section index">
-      <a href="#p-device">Your data</a>
-      <a href="#p-online">Online requests</a>
-      <a href="#p-errors">Error logs</a>
-      <a href="#p-retention">Retention</a>
-      <a href="#p-sale">No sale</a>
-      <a href="#p-children">Children</a>
-      <a href="#p-rights">Your rights</a>
-      <a href="#p-changes">Changes</a>
-      <a href="#p-contact">Contact</a>
-      <a href="#perm-camera">Permissions</a>
-    </nav>
-
-    <section class="group" aria-labelledby="privacy-title-en">
-      <div class="group-head">
-        <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <div><h2 id="privacy-title-en">Privacy Policy</h2><p>What we collect, what we never collect, and how your data stays yours</p></div>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h4"/></svg></span><h3><span class="num">01</span>Your data stays on your device</h3></div>
-          <p>All your business data — invoices, customers, suppliers, inventory, journal entries, balances and settings — is stored locally on your device inside the app. We have no access to it and it is not sent to our servers. You own it and are responsible for backups; uninstalling the app or clearing its data permanently deletes the local data, which can only be restored from a backup you hold.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><h3><span class="num">02</span>What is sent online</h3></div>
-          <p>The app works fully offline. When the internet is available it may send technical error logs to help us fix issues, and fetch support and contact links and updates from our hosting service. These requests never carry your invoices, customers or inventory. There are no trackers or behavioral analytics.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.1"/></svg></span><h3><span class="num">03</span>Error logs</h3></div>
-          <p>When a software error occurs, the app automatically sends a limited technical log: the error text, the screen where it happened, and the app version. The log contains no business data or passwords, and at most 20 reports are sent per day. Its only purpose is fixing the issue, and the feature is invisible and does not affect your work.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><h3><span class="num">04</span>Retention</h3></div>
-          <p>Error logs are kept on our hosting service for a reasonable period for diagnostics and are then removed periodically. Your business data stays only on your device, and we hold no copy of it.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></span><h3><span class="num">05</span>We never sell your data</h3></div>
-          <p>We never sell your data or share it with third parties for commercial or marketing purposes. We collect no personal data about you beyond what you enter yourself in the app (such as your business or customer names), and that stays on your device.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2"/><path d="M4 20c0-3 2.2-5 5-5s5 2 5 5M15 20c0-2 1-3.5 3-3.5"/></svg></span><h3><span class="num">06</span>Children</h3></div>
-          <p>The app is built for business management and accounting, is not directed at children, and we do not collect data about them.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><h3><span class="num">07</span>Your rights</h3></div>
-          <p>Your data is in your hands: you can export it (JSON or PDF), edit it, or delete it from inside the app or by clearing its data. For any request related to error logs, reach us through the support links inside the app.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><h3><span class="num">08</span>Changes to this policy</h3></div>
-          <p>This policy may be updated when the app’s features change. The last-updated date is shown at the top of the page, and the updated version is available inside the app with the new release.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><h3><span class="num">09</span>Contact</h3></div>
-          <p>For any privacy question or request, reach us through the support and contact links shown inside the app.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="group" aria-labelledby="permissions-title-en">
-      <div class="group-head">
-        <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-        <div><h2 id="permissions-title-en">Permissions</h2><p>What Android asks for, why, and how you control it</p></div>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h3><span class="num">01</span>Camera</h3></div>
-          <code class="perm">CAMERA</code>
-          <p>Used to scan product barcodes in the POS, stock counts and inventory, and to attach product images if you choose to. It is requested the first time you open the scanner; if you refuse, manual barcode entry remains available. The camera only captures what you point it at, and images are never sent to any server.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg></span><h3><span class="num">02</span>Internet</h3></div>
-          <code class="perm">INTERNET</code>
-          <p>Required only for the optional services: support links and error logs. Sales, inventory and accounting all work offline, and the app is designed offline-first.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 7 10 10-5 4V3l5 4L7 17"/></svg></span><h3><span class="num">03</span>Bluetooth</h3></div>
-          <code class="perm">BLUETOOTH · BLUETOOTH_SCAN · BLUETOOTH_CONNECT</code>
-          <p>Used to connect to a thermal printer and a Bluetooth barcode scanner. On Android 12+ the “Nearby devices” permission is requested (scan and connect); on older versions, the classic Bluetooth permission. It is not used to infer your location, and the app only connects to devices you pick inside the app.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3><span class="num">04</span>Location (legacy technical requirement)</h3></div>
-          <code class="perm">ACCESS_FINE_LOCATION · ACCESS_COARSE_LOCATION</code>
-          <p>Android 11 and older may request these as a system requirement for scanning nearby Bluetooth devices, not because the app uses your location. The app never reads, stores or sends your location. On Android 12+ these permissions are not requested.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg></span><h3><span class="num">05</span>Files and storage</h3></div>
-          <p>The app does not request broad storage access. When exporting a PDF or a backup, Android’s own save or share sheet opens and you choose the destination. Restore files are only read when you pick them yourself.</p>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></span><h3><span class="num">06</span>How to control permissions</h3></div>
-          <p>You can revoke any permission from: Android Settings → Apps → Nitaq → Permissions. Revoking one only disables its related feature: camera for scanning, Bluetooth for printing, while the rest of the app keeps working.</p>
-          <ul>
-            <li>To delete all local data: system Settings → Nitaq → Clear data, or inside the app under Settings → Data → Reset (requires typing DELETE).</li>
-            <li>You can grant a permission again at any time from the same screen.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <div class="card-head"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l18 18"/><path d="M10.6 5.1A9 9 0 0 1 21 12a9 9 0 0 1-2.5 5.2M6.3 6.3A9 9 0 0 0 12 21"/></svg></span><h3><span class="num">07</span>What we never collect</h3></div>
-          <p>The app never requests or collects:</p>
-          <ul>
-            <li>Contacts, messages or call history.</li>
-            <li>Your geographic location.</li>
-            <li>Personal photos or files.</li>
-            <li>Payment card or bank account data.</li>
-            <li>Invoices, customers, inventory or journal entries — they stay on your device and are never sent.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+  <section class="hero" id="en-top">
+    <p class="eyebrow">Privacy Policy &amp; Permissions</p>
+    <h1>Privacy first. <span class="accent">Your data stays on your device.</span></h1>
+    <p class="lede">Nitaq is an offline-first business management and accounting app. It is designed so your business data stays on your device. This page explains in detail what is stored locally, what may be sent over the internet, and which device permissions the app requests and why.</p>
+    <div class="meta"><span>Last updated: December 18, 2026</span><span>Version 1</span><span>Arabic + English</span></div>
+    <div class="summary"><div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg><p>On your device: invoices, customers, inventory, entries</p></div>
+<div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg><p>Online: support links and technical error logs</p></div>
+<div class="summary-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg><p>We never sell your data or share it for marketing</p></div></div>
+  </section>
+  <nav class="toc" aria-label="Section index"><a href="#en-p-device">Your data stays on your device</a><a href="#en-p-online">What is sent online</a><a href="#en-p-errors">Error logs</a><a href="#en-p-retention">Retention</a><a href="#en-p-sale">We never sell your data</a><a href="#en-p-children">Children</a><a href="#en-p-rights">Your rights</a><a href="#en-p-changes">Changes to this policy</a><a href="#en-p-contact">Contact</a><a href="#en-perm-camera">Camera</a><a href="#en-perm-internet">Internet</a><a href="#en-perm-bluetooth">Bluetooth</a><a href="#en-perm-location">Location (legacy technical requirement)</a><a href="#en-perm-files">Files and storage</a><a href="#en-perm-control">How to control permissions</a><a href="#en-perm-none">What we never collect</a></nav>
+  <section class="group">
+  <div class="group-head">
+    <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 4.4-2.8 7.8-7 9-4.2-1.2-7-4.6-7-9V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
+    <div><h2>Privacy Policy</h2><p>What we collect, what we never collect, and how your data stays yours</p></div>
   </div>
-
+  <div class="cards">
+    <article class="card" id="en-p-device">
+  <div class="card-head"><span class="card-num">01</span><h3>Your data stays on your device</h3></div>
+  
+  <p>All your business data — invoices, customers, suppliers, inventory, journal entries, balances and settings — is stored locally on your device inside the app. We have no access to it and it is not sent to our servers. You own it and are responsible for backups; uninstalling the app or clearing its data permanently deletes the local data, which can only be restored from a backup you hold.</p>
+  
+</article>
+<article class="card" id="en-p-online">
+  <div class="card-head"><span class="card-num">02</span><h3>What is sent online</h3></div>
+  
+  <p>The app works fully offline. When the internet is available it may send technical error logs to help us fix issues, and fetch support and contact links and updates from our hosting service. These requests never carry your invoices, customers or inventory. There are no trackers or behavioral analytics.</p>
+  
+</article>
+<article class="card" id="en-p-errors">
+  <div class="card-head"><span class="card-num">03</span><h3>Error logs</h3></div>
+  
+  <p>When a software error occurs, the app automatically sends a limited technical log: the error text, the screen where it happened, and the app version. The log contains no business data or passwords, and at most 20 reports are sent per day. Its only purpose is fixing the issue, and the feature is invisible and does not affect your work.</p>
+  
+</article>
+<article class="card" id="en-p-retention">
+  <div class="card-head"><span class="card-num">04</span><h3>Retention</h3></div>
+  
+  <p>Error logs are kept on our hosting service for a reasonable period for diagnostics and are then removed periodically. Your business data stays only on your device, and we hold no copy of it.</p>
+  
+</article>
+<article class="card" id="en-p-sale">
+  <div class="card-head"><span class="card-num">05</span><h3>We never sell your data</h3></div>
+  
+  <p>We never sell your data or share it with third parties for commercial or marketing purposes. We collect no personal data about you beyond what you enter yourself in the app (such as your business or customer names), and that stays on your device.</p>
+  
+</article>
+<article class="card" id="en-p-children">
+  <div class="card-head"><span class="card-num">06</span><h3>Children</h3></div>
+  
+  <p>The app is built for business management and accounting, is not directed at children, and we do not collect data about them.</p>
+  
+</article>
+<article class="card" id="en-p-rights">
+  <div class="card-head"><span class="card-num">07</span><h3>Your rights</h3></div>
+  
+  <p>Your data is in your hands: you can export it (JSON or PDF), edit it, or delete it from inside the app or by clearing its data. For any request related to error logs, reach us through the support links inside the app.</p>
+  
+</article>
+<article class="card" id="en-p-changes">
+  <div class="card-head"><span class="card-num">08</span><h3>Changes to this policy</h3></div>
+  
+  <p>This policy may be updated when the app’s features change. The last-updated date is shown at the top of the page, and the updated version is available inside the app with the new release.</p>
+  
+</article>
+<article class="card" id="en-p-contact">
+  <div class="card-head"><span class="card-num">09</span><h3>Contact</h3></div>
+  
+  <p>For any privacy question or request, reach us through the support and contact links shown inside the app.</p>
+  
+</article>
+  </div>
+</section>
+<section class="group">
+  <div class="group-head">
+    <span class="group-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+    <div><h2>Permissions</h2><p>What Android asks for, why, and how you control it</p></div>
+  </div>
+  <div class="cards">
+    <article class="card" id="en-perm-camera">
+  <div class="card-head"><span class="card-num">01</span><h3>Camera</h3></div>
+  <code class="perm">CAMERA</code>
+  <p>Used to scan product barcodes in the POS, stock counts and inventory, and to attach product images if you choose to. It is requested the first time you open the scanner; if you refuse, manual barcode entry remains available. The camera only captures what you point it at, and images are never sent to any server.</p>
+  
+</article>
+<article class="card" id="en-perm-internet">
+  <div class="card-head"><span class="card-num">02</span><h3>Internet</h3></div>
+  <code class="perm">INTERNET</code>
+  <p>Required only for the optional services: support links and error logs. Sales, inventory and accounting all work offline, and the app is designed offline-first.</p>
+  
+</article>
+<article class="card" id="en-perm-bluetooth">
+  <div class="card-head"><span class="card-num">03</span><h3>Bluetooth</h3></div>
+  <code class="perm">BLUETOOTH · BLUETOOTH_SCAN · BLUETOOTH_CONNECT</code>
+  <p>Used to connect to a thermal printer and a Bluetooth barcode scanner. On Android 12+ the “Nearby devices” permission is requested (scan and connect); on older versions, the classic Bluetooth permission. It is not used to infer your location, and the app only connects to devices you pick inside the app.</p>
+  
+</article>
+<article class="card" id="en-perm-location">
+  <div class="card-head"><span class="card-num">04</span><h3>Location (legacy technical requirement)</h3></div>
+  <code class="perm">ACCESS_FINE_LOCATION · ACCESS_COARSE_LOCATION</code>
+  <p>Android 11 and older may request these as a system requirement for scanning nearby Bluetooth devices, not because the app uses your location. The app never reads, stores or sends your location. On Android 12+ these permissions are not requested.</p>
+  
+</article>
+<article class="card" id="en-perm-files">
+  <div class="card-head"><span class="card-num">05</span><h3>Files and storage</h3></div>
+  
+  <p>The app does not request broad storage access. When exporting a PDF or a backup, Android’s own save or share sheet opens and you choose the destination. Restore files are only read when you pick them yourself.</p>
+  
+</article>
+<article class="card" id="en-perm-control">
+  <div class="card-head"><span class="card-num">06</span><h3>How to control permissions</h3></div>
+  
+  <p>You can revoke any permission from: Android Settings → Apps → Nitaq → Permissions. Revoking one only disables its related feature: camera for scanning, Bluetooth for printing, while the rest of the app keeps working.</p>
+  <ul><li>To delete all local data: system Settings → Nitaq → Clear data, or inside the app under Settings → Data → Reset (requires typing DELETE).</li><li>You can grant a permission again at any time from the same screen.</li></ul>
+</article>
+<article class="card" id="en-perm-none">
+  <div class="card-head"><span class="card-num">07</span><h3>What we never collect</h3></div>
+  
+  <p>The app never requests or collects:</p>
+  <ul><li>Contacts, messages or call history.</li><li>Your geographic location.</li><li>Personal photos or files.</li><li>Payment card or bank account data.</li><li>Invoices, customers, inventory or journal entries — they stay on your device and are never sent.</li></ul>
+</article>
+  </div>
+</section>
+</div>
   <footer>
     <div class="lang-ar"><strong>نطاق</strong> · سياسة الخصوصية والأذونات · آخر تحديث 18 كانون الأول 2026 · متاحة بالعربية والإنجليزية</div>
     <div class="lang-en"><strong>Nitaq</strong> · Privacy Policy &amp; Permissions · Last updated December 18, 2026 · Available in Arabic and English</div>
@@ -401,10 +399,7 @@
 <script>
 (function () {
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
-  var titles = {
-    ar: 'نطاق — سياسة الخصوصية والأذونات | Nitaq Privacy & Permissions',
-    en: 'Nitaq Privacy & Permissions — نطاق | Privacy Policy'
-  };
+  var titles = {"ar":"سياسة الخصوصية والأذونات | Privacy Policy & Permissions — نطاق Nitaq","en":"Privacy Policy & Permissions | سياسة الخصوصية والأذونات — Nitaq نطاق"};
   function apply(lang) {
     document.body.setAttribute('data-lang', lang);
     document.documentElement.setAttribute('lang', lang);
